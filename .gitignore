@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+.env
+ABPPY0816J-2025 (1).pdf
